@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA — Premium Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.3.0/color-thief.umd.js"></script>
+</head>
+<body>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ===== GLOBAL BACKGROUND ===== -->
+  <div class="global-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+    <div class="glass-overlay"></div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" data-page="home">
+        <span class="logo-mark">◈</span>
+        <span class="logo-text">AURA</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="#" class="nav-link" data-page="shop">Shop</a></li>
+        <li><a href="#" class="nav-link" data-page="home" data-scroll="featured">Collections</a></li>
+        <li><a href="#" class="nav-link" data-page="home" data-scroll="about">About</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGES WRAPPER ===== -->
+  <main class="pages-wrapper" id="pagesWrapper">
+
+    <!-- ========== HOME PAGE ========== -->
+    <section class="page active" id="page-home">
+
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+
+
+        <div class="hero-content">
+          <div class="hero-label reveal">NEW COLLECTION 2025</div>
+          <h1 class="hero-title reveal">
+            <span>Wear Your</span>
+            <em>Aura</em>
+          </h1>
+          <p class="hero-sub reveal">Premium essentials crafted for those who move differently. Each piece tells a story of refined living.</p>
+          <div class="hero-ctas reveal">
+            <button class="btn btn-primary" data-page="shop">Explore Shop</button>
+            <button class="btn btn-ghost" data-scroll="featured">View Collections</button>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card-glow-ring"></div>
+          <div class="hero-product-card">
+            <div class="card-glow"></div>
+            <div class="floating-tag">bestseller</div>
+            <div class="hero-sparkle-badge">✦ #1 Pick</div>
+            <div class="hero-product-img">
+              <div class="product-placeholder hero-placeholder">
+                <img src="assets/Aesthetic Sky Blue lenin Shirt & White Lenin Pants Perfect For Beach Vibe.jpg" class="product-real-image" alt="Sky Blue Linen Set" crossorigin="anonymous" />
+              </div>
+            </div>
+            <div class="hero-card-info">
+              <span>Sky Blue Linen Set</span>
+              <span>$150</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ===== MARQUEE TICKER ===== -->
+      <div class="marquee-bar">
+        <div class="marquee-track">
+          <span class="marquee-item">✦ PREMIUM QUALITY</span>
+          <span class="marquee-item">✦ FREE SHIPPING WORLDWIDE</span>
+          <span class="marquee-item">✦ 30-DAY FREE RETURNS</span>
+          <span class="marquee-item">✦ EST. 2025</span>
+          <span class="marquee-item">✦ HANDCRAFTED DETAILS</span>
+          <span class="marquee-item">✦ SUSTAINABLY MADE</span>
+          <span class="marquee-item">✦ PREMIUM QUALITY</span>
+          <span class="marquee-item">✦ FREE SHIPPING WORLDWIDE</span>
+          <span class="marquee-item">✦ 30-DAY FREE RETURNS</span>
+          <span class="marquee-item">✦ EST. 2025</span>
+          <span class="marquee-item">✦ HANDCRAFTED DETAILS</span>
+          <span class="marquee-item">✦ SUSTAINABLY MADE</span>
+        </div>
+      </div>
+
+      <!-- Stats Section -->
+      <section class="stats-section reveal-section">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item reveal">
+              <div class="stat-num" data-count="48">0</div>
+              <div class="stat-label">Unique Products</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-num" data-count="12">0</div>
+              <div class="stat-label">Color Palettes</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-num" data-count="99">0</div>
+              <div class="stat-label">Satisfaction %</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-num" data-count="24">0</div>
+              <div class="stat-label">Collections</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="featured-section" id="featured">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">CURATED FOR YOU</div>
+            <h2 class="section-title">Featured <em>Pieces</em></h2>
+          </div>
+
+          <div class="featured-grid" id="featuredGrid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== TESTIMONIALS ===== -->
+      <section class="testimonials-section reveal-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div class="section-label">WHAT THEY SAY</div>
+            <h2 class="section-title">Loved by <em>Thousands</em></h2>
+          </div>
+          <div class="testimonials-grid">
+            <div class="testi-card reveal">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"I've never received so many compliments on a single hoodie. The quality is insane — feels like wearing a cloud."</p>
+              <div class="testi-author">
+                <div class="testi-avatar" style="--av-color:#E84B2E">JR</div>
+                <div>
+                  <div class="testi-name">Jordan R.</div>
+                  <div class="testi-meta">Verified Buyer · Ember Hoodie</div>
+                </div>
+                <div class="testi-verified">✓</div>
+              </div>
+            </div>
+            <div class="testi-card reveal">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"The Ocean Drift Lows are the most comfortable shoes I own. The suede is buttery and the sole has perfect grip. Worth every penny."</p>
+              <div class="testi-author">
+                <div class="testi-avatar" style="--av-color:#2673D9">MS</div>
+                <div>
+                  <div class="testi-name">Maya S.</div>
+                  <div class="testi-meta">Verified Buyer · Ocean Drift Low</div>
+                </div>
+                <div class="testi-verified">✓</div>
+              </div>
+            </div>
+            <div class="testi-card reveal">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"AURA doesn't just sell clothes — they sell a whole vibe. The website changes color with every product and it genuinely made me excited to shop."</p>
+              <div class="testi-author">
+                <div class="testi-avatar" style="--av-color:#7C3AED">AK</div>
+                <div>
+                  <div class="testi-name">Alex K.</div>
+                  <div class="testi-meta">Verified Buyer · Violet Studio Jacket</div>
+                </div>
+                <div class="testi-verified">✓</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Color Story Section -->
+      <section class="color-story reveal-section">
+        <div class="container">
+          <div class="color-story-inner">
+            <div class="cs-text reveal">
+              <div class="section-label">THE AURA SYSTEM</div>
+              <h2 class="section-title">Color is the <em>Language</em></h2>
+              <p>Every product in our collection is designed around a signature hue. Your mood, your color, your aura. The website transforms with you.</p>
+              <button class="btn btn-primary" data-page="shop">Browse by Color</button>
+            </div>
+            <div class="cs-palette reveal">
+              <div class="palette-ring" id="paletteRing">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-section" id="about">
+        <div class="container">
+          <div class="about-inner">
+            <div class="about-img reveal">
+              <div class="about-visual">
+                <div class="av-orb av-orb-1"></div>
+                <div class="av-orb av-orb-2"></div>
+                <div class="av-card">
+                  <div class="av-tag">est. 2025</div>
+                  <p class="av-quote">"Design is not just what it looks like. Design is how it makes you feel."</p>
+                </div>
+              </div>
+            </div>
+            <div class="about-text reveal">
+              <div class="section-label">OUR STORY</div>
+              <h2 class="section-title">Born from <em>Clarity</em></h2>
+              <p>AURA was founded on a single belief: that premium fashion should feel as effortless as it looks. We obsess over every detail — the weight of a fabric, the arc of a sole, the drop of a silhouette.</p>
+              <p>Every piece is designed with intention. Every color chosen with purpose. Every stitch a deliberate act of care.</p>
+              <div class="about-badges">
+                <div class="badge">🌿 Sustainable</div>
+                <div class="badge">✦ Handcrafted</div>
+                <div class="badge">⚡ Fast Delivery</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter reveal-section">
+        <div class="container">
+          <div class="newsletter-inner reveal">
+            <div class="nl-orb"></div>
+            <div class="section-label">STAY IN THE LOOP</div>
+            <h2 class="section-title">Join the <em>Movement</em></h2>
+            <p>Get early access to new drops, exclusive colorways, and members-only pricing.</p>
+            <div class="nl-form">
+              <input type="email" class="nl-input" placeholder="your@email.com" />
+              <button class="btn btn-primary">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PRESS BAR ===== -->
+      <section class="press-bar reveal-section">
+        <div class="container">
+          <div class="press-label reveal">AS FEATURED IN</div>
+          <div class="press-logos reveal">
+            <span class="press-name">Vogue</span>
+            <span class="press-dot">·</span>
+            <span class="press-name">GQ</span>
+            <span class="press-dot">·</span>
+            <span class="press-name">Hypebeast</span>
+            <span class="press-dot">·</span>
+            <span class="press-name">Highsnobiety</span>
+            <span class="press-dot">·</span>
+            <span class="press-name">Complex</span>
+            <span class="press-dot">·</span>
+            <span class="press-name">i-D</span>
+          </div>
+        </div>
+      </section>
+
+    </section>
+    <!-- END HOME PAGE -->
+
+
+    <!-- ========== SHOP PAGE ========== -->
+    <section class="page" id="page-shop">
+      <div class="shop-header">
+        <div class="container">
+          <div class="shop-header-inner reveal">
+            <div>
+              <div class="section-label">BROWSE COLLECTION</div>
+              <h1 class="shop-title">The <em>Shop</em></h1>
+            </div>
+            <div class="shop-controls">
+              <div class="sort-select-wrap">
+                <select class="sort-select" id="sortSelect">
+                  <option value="default">Sort: Featured</option>
+                  <option value="price-asc">Price: Low–High</option>
+                  <option value="price-desc">Price: High–Low</option>
+                  <option value="name">Name A–Z</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="filter-bar reveal">
+            <div class="filter-group">
+              <span class="filter-label">Category</span>
+              <div class="filter-chips" id="categoryFilters">
+                <button class="chip active" data-filter="category" data-value="all">All</button>
+                <button class="chip" data-filter="category" data-value="clothing">Clothing</button>
+                <button class="chip" data-filter="category" data-value="shoes">Shoes</button>
+                <button class="chip" data-filter="category" data-value="accessories">Accessories</button>
+              </div>
+            </div>
+            <div class="filter-group">
+              <span class="filter-label">Color</span>
+              <div class="color-filter-dots" id="colorFilters">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="product-count reveal" id="productCount">Showing 0 products</div>
+        <div class="products-grid" id="productsGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+    <!-- END SHOP PAGE -->
+
+
+    <!-- ========== PRODUCT DETAIL PAGE ========== -->
+    <section class="page" id="page-product">
+      <div class="container">
+        <div class="breadcrumb" id="breadcrumb">
+          <a href="#" data-page="home">Home</a>
+          <span>›</span>
+          <a href="#" data-page="shop">Shop</a>
+          <span>›</span>
+          <span id="breadcrumbProduct">Product</span>
+        </div>
+
+        <div class="product-detail" id="productDetail">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+    <!-- END PRODUCT PAGE -->
+
+  </main>
+  <!-- END PAGES WRAPPER -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo" data-page="home">
+            <span class="logo-mark">◈</span>
+            <span class="logo-text">AURA</span>
+          </a>
+          <p class="footer-tagline">Premium essentials crafted for those who move differently.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.25 8.25 0 004.83 1.56V6.79a4.85 4.85 0 01-1.06-.1z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-nav-cols">
+          <div class="footer-col">
+            <div class="footer-col-title">Shop</div>
+            <ul>
+              <li><a href="#" data-page="shop">All Products</a></li>
+              <li><a href="#" data-page="shop">Clothing</a></li>
+              <li><a href="#" data-page="shop">Shoes</a></li>
+              <li><a href="#" data-page="shop">Accessories</a></li>
+              <li><a href="#" data-page="shop">New Arrivals</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <ul>
+              <li><a href="#" data-page="home" data-scroll="about">Our Story</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Support</div>
+            <ul>
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Returns</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Track Order</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 AURA. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="icon-btn" id="cartClose">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- Populated by JS -->
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <!-- Populated by JS -->
+    </div>
+  </aside>
+
+
+  <!-- ===== TOAST NOTIFICATION ===== -->
+  <div class="toast" id="toast">
+    <div class="toast-icon">✓</div>
+    <div class="toast-msg" id="toastMsg">Added to cart</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
